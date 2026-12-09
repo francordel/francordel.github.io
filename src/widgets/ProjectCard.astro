@@ -83,7 +83,7 @@ const technologyComponents = {
                     const TechComponent = technologyComponents[tech];
                     return (
                         <div class="tech-icon">
-                            <TechComponent />
+                            {TechComponent ? <TechComponent /> : <span style="font-size:0.7rem;white-space:nowrap">{tech}</span>}
                         </div>
                     );
                 })}
